@@ -8,7 +8,7 @@
 
 <div align="center">
 
-[![Webpage](https://img.shields.io/badge/Webpage-Live-2ea44f)](https://greenoso.github.io/NextGen-CAPTCHAs_webpage/)
+[![Webpage](https://img.shields.io/badge/Webpage-Live-2ea44f)](https://jiachengliu12345.github.io/NextGen-CAPTCHAs_webpage/)
 [![arXiv](https://img.shields.io/badge/📃-Arxiv-red)](https://arxiv.org/abs/2602.09012)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/MetaAgentX/NextGen-CAPTCHAs)
 [![Open In Spaces](https://img.shields.io/badge/🤗-Open%20In%20Spaces-blue)](https://huggingface.co/spaces/zcahjl3/NextGen-CAPTCHAs)
@@ -66,7 +66,7 @@ This repository provides:
 
 - [2026-05-01] Next-Gen CAPTCHAs is accepted at ICML 2026!!! Congrats to all the co-authors!!!
 - [2026-02-09] Interactive demo is live on Hugging Face Spaces: https://huggingface.co/spaces/zcahjl3/NextGen-CAPTCHAs
-- [2026-02-09] Project webpage is live: https://greenoso.github.io/NextGen-CAPTCHAs_webpage/
+- [2026-02-09] Project webpage is live: https://jiachengliu12345.github.io/NextGen-CAPTCHAs_webpage/
 
 ## Quick Start
 
